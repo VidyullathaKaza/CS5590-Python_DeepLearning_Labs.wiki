@@ -224,6 +224,16 @@ We can see clearly that KNN got high accuracy when compared to GNB.
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-1.jpg)
 
-![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-1.jpg)
+By implementing the above code we can determine the Kmeans is 3.
 
-![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-1.jpg)
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-2.png)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-3.png)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-4.png)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-5.png)
+
+**b. Silhouette Score**
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-6.png)

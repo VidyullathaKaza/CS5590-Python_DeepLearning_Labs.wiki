@@ -24,7 +24,7 @@ This Lab work is divided into 6 parts, to get familiar with python and Machine l
 
 * Loop structures, Conditional statements, Functions, Tuples.
 * Complex data types, Dictionary, Sets, Python Functions, Web Scraping.
-* Classes, Object-Oriented Concepts, Inheritance, instances, Scientific packages.
+* Classes, Object-Oriented Concepts, Inheritance, instances.
 * Data types, Operators, Conditional Statements.
 * Introduction to Machine Learning, terminology in Machine Learning, Regression, Clustering, Classification, Evaluating model.
 

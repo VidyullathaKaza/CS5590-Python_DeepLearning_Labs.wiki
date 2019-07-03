@@ -142,6 +142,8 @@ The details of the agent, Flight and the other details as per the classes has be
 
 ## Question-4
 
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question4.png)
+
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question4-1.png)
 
 Split the dataset to the training set and test set
@@ -182,6 +184,8 @@ From this result, the feature __year_resale_value ,  power_per_factor ,Horserpoe
 
 **Question-5**
 
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question5.png)
+
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question5-1.png)
  
 
@@ -221,6 +225,8 @@ We can see clearly that KNN got high accuracy when compared to GNB.
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question5-5.png)
 
 **Question-6**
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6.png)
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-1/Documentation/Screenshots/Question6-1.jpg)
 

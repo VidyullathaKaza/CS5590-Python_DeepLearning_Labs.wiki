@@ -266,6 +266,9 @@ We can see from below loss and Accuracy graph LSTM performs very well on spam te
 
 ## Task-5
 
+## Objective:
+Comparing the LSTM and CNN Model Using the above models.
+
 Observations:
 * CNN has achieved good validation accuracy with high consistency, LSTM gave average performance but not consistent as CNN.
 * LSTM model architecture is not for deployment in production.

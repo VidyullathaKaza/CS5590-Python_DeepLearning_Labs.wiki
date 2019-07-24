@@ -227,6 +227,10 @@ Also plotted the Loss and Accuracy on graph. The detailed explanation given belo
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task33.PNG)
 
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/Task34.jpeg)
+
+**Conclusion:**
+We can see from below loss and Accuracy graph CNN performs very well on spam text classification datasets.
 
 Conclusion: Accuracy is 86% and Loss is 28%
 
@@ -251,6 +255,11 @@ Also plotted the Loss and Accuracy on graph. The detailed explanation given belo
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task42.PNG)
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task43.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/Task44.jpeg)
+
+**Conclusion:**
+We can see from below loss and Accuracy graph LSTM performs very well on spam text classification datasets.
 
 **Loss:** 8% 
 **Accuracy:** 98%
@@ -280,5 +289,3 @@ To apply CNN Model on Image Dataset.
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task65.PNG)
 
-**Conclusion:**
-We can see from below loss and Accuracy graph CNN performs very well on image datasets.

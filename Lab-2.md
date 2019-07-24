@@ -213,7 +213,7 @@ Implementing the Text Classification using the CNN Model on Spam text classifica
 
 ### Approaches:
 
-For Text Classification using CNN, we have used the Positive and Negative Polarity datasets. First of all, we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
+For Text Classification using CNN, we have used Spam text classification datasets. First of all, we have loaded data from files.
 
 Split the processed data into train and test for our model.
 
@@ -233,10 +233,10 @@ Conclusion: Accuracy is 86% and Loss is 28%
 ## Task-4
 
 Objective:
-Implementing the Text Classification using the LSTM Model on text dataset.
+Implementing the Text Classification using the LSTM Model on Spam text classification dataset.
 
 Approaches:
-For Text Classification using CNN we have used the Positive and Negative Polarity datasets.First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
+For Text Classification using CNN we have used the Positive and Negative Polarity datasets. First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
 
 Split the processed data into train and test for our model.
 
@@ -251,6 +251,9 @@ Also plotted the Loss and Accuracy on graph. The detailed explanation given belo
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task42.PNG)
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task43.PNG)
+
+**Loss:** 8% 
+**Accuracy:** 98%
 
 ## Task-5
 

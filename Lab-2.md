@@ -20,7 +20,7 @@ Lab Id: 4</h4>
 
 
 ## Objective
-Linear regression uses the general linear equationY=b0+b1*X where Y is a continuous dependent variable(for example predicting the prices of houses). Logistic regression is another generalized linear model procedure using the same basic formula, but instead of the continuously, it is regressing for the probability of a categorical outcome (for example predicting Email as spam or NOT spam. Also, another example can be using MNIST dataset in which the labels of the dataset are 10 different categories. So, the problem will be predicting the correct category of the input dataset).
+Linear regression uses the general linear equationY=b0+b1*X where Y is a continuous dependent variable(for example predicting the prices of houses). Logistic regression is another generalized linear model procedure using the same basic formula, but instead of the continuously, it is regressing for the probability of a categorical outcome (for example predicting Email as spam or NOT spam. Also, another example can be using MNIST dataset in which the labels of the dataset are 10 different categories. So, the problem will be predicting the correct category of the input dataset). To apply CNN, LSTM and RNN models on text and image datasets for Text and Image Classification.
 
 ## Features
 * Implement the Linear Regression.
@@ -204,3 +204,71 @@ part 4-
 accuracy = 0.92 and loss = 0.27 (over test dataset)
 
 Thus it is observed that we get slightly more accuracy when epoch is 100, optimizer is SGD, less batch size and nb class is 10 compared to others.
+
+## Task-3
+
+### Objective:
+
+Implementing the Text Classification using the CNN Model on Spam text classification dataset.
+
+### Approaches:
+
+For Text Classification using CNN, we have used the Positive and Negative Polarity datasets. First of all, we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
+
+Split the processed data into train and test for our model.
+
+Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task3.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task31.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task32.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task33.PNG)
+
+
+Conclusion: Accuracy is 86% and Loss is 28%
+
+## Task-4
+
+Objective:
+Implementing the Text Classification using the LSTM Model on text dataset.
+
+Approaches:
+For Text Classification using CNN we have used the Positive and Negative Polarity datasets.First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
+
+Split the processed data into train and test for our model.
+
+The setup the LSTM Model using Embedding. Add the LSTM layer of 100 with dropout 20% .Added the Dense of size 2 and activation used is sigmoid . Compile model using adam optimizer Perform Model fitting on train data and evaluated the model score and accuracy.
+
+Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task4.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task41.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task42.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task43.PNG)
+
+## Task-5
+
+Observations:
+* CNN has achieved good validation accuracy with high consistency, LSTM gave average performance but not consistent as CNN.
+* LSTM model architecture is not for deployment in production.
+* CNN outperformed LSTM in training time.
+
+## Task-6
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task6.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task61.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task62.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task63.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task64.PNG)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task65.PNG)

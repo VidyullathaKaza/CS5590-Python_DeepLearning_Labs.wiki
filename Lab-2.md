@@ -240,7 +240,7 @@ Conclusion: Accuracy is 86% and Loss is 28%
 
 Split the processed data into train and test for our model.
 
-The setup the LSTM Model using Embedding. Add the LSTM layer of 100 with dropout 20%. Added the Dense of size 2 and activation used is sigmoid. Compile model using Adam optimizer Perform Model fitting on train data and evaluated the model score and accuracy.
+The setup the LSTM Model using Embedding. Add the LSTM layer with dropout 50%. Added the Dense of size 512 and activation used is relu, Dense of size 256 and activation used is tanh, Dense of size 2 and activation used is softmax. Compile model using Adam optimizer Perform Model fitting on train data and evaluated the model score and accuracy.
 
 Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
 

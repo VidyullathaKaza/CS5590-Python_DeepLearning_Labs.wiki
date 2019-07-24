@@ -115,18 +115,25 @@ Conclusion:
 Using the evaluation above we can see that the RMSprop gives the better training loss as compared to Adam optimizer and also Epoch and learning rate playes very significant role in same.
 
 
-Task-2:
+## Task-2:
+
 Problem Statement:
 Implement Logistic Regression with any data set of your choice.
+
 a. Show the graph in TensorBoard
+
 b. Show the Loss in TensorBoard
+
 c. use score=model.evaluate(x_text, y_test)and then print(‘test accuracy’, score[1])to print the accuracy
-c. Change three hyper-parameter and report how the accuracy changes
+
+d. Change three hyper-parameter and report how the accuracy changes
 
 ## Objective:
+
 Linear regression uses the general linear equationY=b0+b1*X where Y is a continuous dependent variable(for example predicting the prices of houses). Logistic regression is another generalized linear model procedure using the same basic formula, but instead of the continuousY, it is regressing for the probability of a categorical outcome (for example predicting Email as spam or NOT spam.
 
 ## Dataset used
+
 MNIST dataset is used for this problem, in which the labels of the dataset are 10 different categories.
 
 ## Code Snippet:
@@ -138,6 +145,8 @@ MNIST dataset is used for this problem, in which the labels of the dataset are 1
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/c2.3.png)
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/c2.4.png)
+
+![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/o1.png)
 
 Parameter:
 Part 1 of the problem:

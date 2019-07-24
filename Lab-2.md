@@ -232,15 +232,15 @@ Conclusion: Accuracy is 86% and Loss is 28%
 
 ## Task-4
 
-Objective:
-Implementing the Text Classification using the LSTM Model on Spam text classification dataset.
+## Objective:
 
-Approaches:
-For Text Classification using CNN we have used the Positive and Negative Polarity datasets. First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
+**Implementing the Text Classification using the LSTM Model on Spam text classification dataset.**
+
+## Approaches:
 
 Split the processed data into train and test for our model.
 
-The setup the LSTM Model using Embedding. Add the LSTM layer of 100 with dropout 20% .Added the Dense of size 2 and activation used is sigmoid . Compile model using adam optimizer Perform Model fitting on train data and evaluated the model score and accuracy.
+The setup the LSTM Model using Embedding. Add the LSTM layer of 100 with dropout 20%. Added the Dense of size 2 and activation used is sigmoid. Compile model using Adam optimizer Perform Model fitting on train data and evaluated the model score and accuracy.
 
 Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
 
@@ -264,6 +264,10 @@ Observations:
 
 ## Task-6
 
+**Objective:**
+
+To apply CNN Model on Image Dataset.
+
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task6.PNG)
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task61.PNG)
@@ -275,3 +279,6 @@ Observations:
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task64.PNG)
 
 ![](https://github.com/VidyullathaKaza/CS5590-Python_DeepLearning_Labs/blob/master/Lab-2/Documentation/task65.PNG)
+
+**Conclusion:**
+We can see from below loss and Accuracy graph CNN performs very well on image datasets.
